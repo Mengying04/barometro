@@ -5,9 +5,9 @@
     "domingo": "2026-05-10"
   },
   "metro_ligero": {
-    "laborable": "2026-12-09",
-    "sabado": "2026-12-05",
-    "domingo": "2026-12-06"
+    "laborable": "2026-12-15",
+    "sabado": "2026-12-12",
+    "domingo": "2026-12-13"
   },
   "cercanias": {
     "laborable": "2026-12-17",
@@ -15,18 +15,18 @@
     "domingo": "2026-12-13"
   },
   "emt": {
-    "laborable": "2026-12-09",
-    "sabado": "2026-12-05",
-    "domingo": "2026-12-06"
+    "laborable": "2026-12-15",
+    "sabado": "2026-12-12",
+    "domingo": "2026-12-13"
   },
   "interurbanos": {
     "laborable": "2026-12-15",
-    "sabado": "2026-12-05",
+    "sabado": "2026-12-12",
     "domingo": "2026-12-20"
   },
   "urbanos": {
     "laborable": "2026-12-15",
-    "sabado": "2026-12-05",
-    "domingo": "2026-12-13"
+    "sabado": "2026-12-12",
+    "domingo": "2026-12-20"
   }
 }
