@@ -5,16 +5,16 @@
 
 Conjuntos descargados del [Portal de Datos Abiertos de la Comunidad de Madrid](https://datos.comunidad.madrid) con `src/descargar_datos.py`.
 
-Fecha de descarga: 2026-11-25.
+Fecha de descarga: 2026-11-30.
 
 Los ficheros se guardan en `datos/originales/<id>/` y no se suben a GitHub; se regeneran ejecutando el script.
 
 | Título | Ficha | Licencia | Última modificación | Formatos | Filas (CSV) |
 |---|---|---|---|---|---|
 | Centros educativos de la comunidad de Madrid | [centros_educativos](https://datos.comunidad.madrid/dataset/centros_educativos) | Creative Commons Attribution | 2026-05-05 | CSV, JSON | 7.757 |
-| Centros, servicios y establecimientos sanitarios | [centros_servicios_establecimientos_sanitarios](https://datos.comunidad.madrid/dataset/centros_servicios_establecimientos_sanitarios) | Creative Commons Attribution | 2026-11-25 | CSV, JSON | 46.222 |
-| Desfibriladores externos fuera del ámbito sanitario | [desfibriladores_externos_fuera_ambito_sanitario](https://datos.comunidad.madrid/dataset/desfibriladores_externos_fuera_ambito_sanitario) | Creative Commons Attribution | 2026-11-25 | CSV, JSON | 13.664 |
-| Alojamientos turísticos de la Comunidad de Madrid | [alojamientos_turisticos](https://datos.comunidad.madrid/dataset/alojamientos_turisticos) | Creative Commons Attribution | 2026-11-23 | CSV, JSON | 8.240 |
+| Centros, servicios y establecimientos sanitarios | [centros_servicios_establecimientos_sanitarios](https://datos.comunidad.madrid/dataset/centros_servicios_establecimientos_sanitarios) | Creative Commons Attribution | 2026-11-30 | CSV, JSON | 46.252 |
+| Desfibriladores externos fuera del ámbito sanitario | [desfibriladores_externos_fuera_ambito_sanitario](https://datos.comunidad.madrid/dataset/desfibriladores_externos_fuera_ambito_sanitario) | Creative Commons Attribution | 2026-11-30 | CSV, JSON | 13.685 |
+| Alojamientos turísticos de la Comunidad de Madrid | [alojamientos_turisticos](https://datos.comunidad.madrid/dataset/alojamientos_turisticos) | Creative Commons Attribution | 2026-11-30 | CSV, JSON | 8.172 |
 | Declaraciones responsables de actividad de viviendas de uso turístico de la Comunidad de Madrid presentadas | [declaraciones_actividad_viviendas_uso_turistico](https://datos.comunidad.madrid/dataset/declaraciones_actividad_viviendas_uso_turistico) | Creative Commons Attribution | 2026-11-16 | CSV, JSON, ZIP | 1.141 |
 | Secciones censales | [secciones_censales](https://datos.comunidad.madrid/dataset/secciones_censales) | Creative Commons Attribution | 2025-02-07 | CSV, JSON, SHP | 4.417 |
 | Festivos regionales y locales año en curso | [festivos_regionales_locales](https://datos.comunidad.madrid/dataset/festivos_regionales_locales) | Creative Commons Attribution | 2026-01-13 | CSV, JSON | 338 + 12 |
@@ -47,7 +47,7 @@ Descargadas con `src/descargar_externas.py` en `datos/originales/<carpeta>/`.
 - **Carpeta:** `datos/originales/ine_adrh/`
 - **Enlace:** https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088&idp=1254735976608
 - **Licencia:** Reutilización libre citando la fuente: «Fuente: Instituto Nacional de Estadística (INE)» ([aviso legal](https://www.ine.es/aviso_legal))
-- **Fecha de descarga:** 2026-11-25
+- **Fecha de descarga:** 2026-11-30
 - **Versión de los datos:** Años 2015–2024 (último disponible: **2024**); tablas actualizadas el 2026-10-15
 - **Ficheros:**
   - 31097.csv (Indicadores de renta media y mediana): 300.660 filas
@@ -60,7 +60,7 @@ Descargadas con `src/descargar_externas.py` en `datos/originales/<carpeta>/`.
 - **Carpeta:** `datos/originales/ine_seccionado/`
 - **Enlace:** https://www.ine.es/ss/Satellite?L=es_ES&c=Page&cid=1259952026632&p=1259952026632&pagename=ProductosYServicios%2FPYSLayout (fichero https://www.ine.es/prodyser/cartografia/seccionado_2025.zip)
 - **Licencia:** Reutilización libre citando la fuente: «Fuente: Instituto Nacional de Estadística (INE)» ([aviso legal](https://www.ine.es/aviso_legal))
-- **Fecha de descarga:** 2026-11-25
+- **Fecha de descarga:** 2026-11-30
 - **Versión de los datos:** Seccionado a 1 de enero de 2025
 - **Ficheros:**
   - seccionado_2025.zip: shapefile `España_Seccionado2025_ETRS89H30/SECC_CE_20250101.shp` (ETRS89 / UTM 30N, EPSG:25830); capa.txt: ruta del .shp dentro del ZIP
@@ -72,12 +72,12 @@ Descargadas con `src/descargar_externas.py` en `datos/originales/<carpeta>/`.
 - **Carpeta:** `datos/originales/madrid_censo_locales/`
 - **Enlace:** https://datos.madrid.es/dataset/200085-0-censo-locales
 - **Licencia:** Creative Commons Attribution 4.0 International (CC BY 4.0). Citar: «Fuente: Ayuntamiento de Madrid»
-- **Fecha de descarga:** 2026-11-25
-- **Versión de los datos:** Actualización diaria; ficheros del 2026-11-25
+- **Fecha de descarga:** 2026-11-30
+- **Versión de los datos:** Actualización diaria; ficheros del 2026-11-30
 - **Ficheros:**
-  - locales.csv (Locales; original `200085-0-censo-locales_2_20261125_063055.csv`): 203.830 filas
-  - actividades.csv (Actividades; original `200085-0-censo-locales_4_20261125_063835.csv`): 225.969 filas
-  - terrazas.csv (Terrazas; original `200085-0-censo-locales_5_20261125_064248.csv`): 6.626 filas
+  - locales.csv (Locales; original `200085-0-censo-locales_2_20261130_063106.csv`): 203.838 filas
+  - actividades.csv (Actividades; original `200085-0-censo-locales_4_20261130_063841.csv`): 225.965 filas
+  - terrazas.csv (Terrazas; original `200085-0-censo-locales_5_20261130_064239.csv`): 6.631 filas
   - estructura_ds_ficherocla.pdf (Censo de Locales y Actividades. Contenido y estructura del fichero)
   - estructura_ds_ficherocla_terrazas.pdf (Terrazas de hostelería y restauración. Contenido y estructura del fichero)
 - No se descargan las copias JSON/XML (mismo contenido) ni el fichero «Locales con información de licencia».
@@ -87,10 +87,10 @@ Descargadas con `src/descargar_externas.py` en `datos/originales/<carpeta>/`.
 - **Carpeta:** `datos/originales/osm_hosteleria/`
 - **Enlace:** https://www.openstreetmap.org/copyright
 - **Licencia:** Open Database License (ODbL) 1.0. Citar: «© colaboradores de OpenStreetMap» con enlace a https://www.openstreetmap.org/copyright
-- **Fecha de descarga:** 2026-11-25
-- **Versión de los datos:** Datos OSM a 2026-11-25T18:01:49Z
+- **Fecha de descarga:** 2026-11-30
+- **Versión de los datos:** Datos OSM a 2026-11-30T15:42:51Z
 - **Ficheros:**
-  - osm_hosteleria.json: 15.690 elementos (restaurant 7.682, bar 2.342, cafe 2.230, fast_food 1.799, pub 1.637); 5.765 con etiqueta `cuisine`
+  - osm_hosteleria.json: 15.694 elementos (restaurant 7.683, bar 2.342, cafe 2.233, fast_food 1.799, pub 1.637); 5.767 con etiqueta `cuisine`
   - consulta.overpassql: consulta usada
 - Se incluye `amenity=pub` porque en España muchos bares están etiquetados así; se puede filtrar después.
 - Nodos con `lat`/`lon`; vías y relaciones con su punto central (`center`).
@@ -101,8 +101,8 @@ Descargadas con `src/descargar_externas.py` en `datos/originales/<carpeta>/`.
 - **Carpeta:** `datos/originales/osm_universidades/`
 - **Enlace:** https://www.openstreetmap.org/copyright
 - **Licencia:** Open Database License (ODbL) 1.0. Citar: «© colaboradores de OpenStreetMap» con enlace a https://www.openstreetmap.org/copyright
-- **Fecha de descarga:** 2026-11-25
-- **Versión de los datos:** Datos OSM a 2026-11-25T18:02:47Z
+- **Fecha de descarga:** 2026-11-30
+- **Versión de los datos:** Datos OSM a 2026-11-30T15:44:51Z
 - **Ficheros:**
   - osm_universidades.json: 168 elementos (node 42, relation 14, way 112), con geometría completa (`out geom`)
   - consulta.overpassql: consulta usada
@@ -114,8 +114,8 @@ Descargadas con `src/descargar_externas.py` en `datos/originales/<carpeta>/`.
 - **Carpeta:** `datos/originales/crtm_paradas/`
 - **Enlace:** Portal de datos abiertos del CRTM, https://datos.crtm.es/ — Metro: ficha «Datos abiertos: Elementos de la Red de Metro» (capa https://services5.arcgis.com/UxADft6QPcvFyDU1/arcgis/rest/services/M4_Red/FeatureServer/0); resto: fichas GTFS https://datos.crtm.es/datasets/crtm::gtfs-red-de-metro, https://datos.crtm.es/datasets/crtm::gtfs-red-de-metro-ligero, https://datos.crtm.es/datasets/crtm::gtfs-red-de-cercanías, https://datos.crtm.es/datasets/crtm::gtfs-red-de-autobuses-interurbanos, https://datos.crtm.es/datasets/crtm::gtfs-red-de-emt, https://datos.crtm.es/datasets/crtm::gtfs-red-de-autobuses-urbanos; demanda: https://datos.crtm.es/datasets/crtm::crtm-evolucion-demanda-diaria (ficheros servidos desde https://www.arcgis.com/sharing/rest/content/items/<id>/data)
 - **Licencia:** [Licencia de datos abiertos y estáticos del CRTM](https://www.crtm.es/licencia-de-uso): uso comercial y no comercial. Obligaciones: mostrar **«Powered by CRTM»** con enlace a [crtm.es](http://www.crtm.es/) en webs y apps; **garantizar que la información mostrada esté siempre actualizada** (volver a ejecutar este script); citar al CRTM como fuente indicando si son datos en bruto o explotados; conservar los metadatos de fecha de actualización; no sugerir que el CRTM patrocina o apoya el producto
-- **Fecha de descarga:** 2026-11-25
-- **Versión de los datos:** metro_estaciones: capa editada el 2026-06-05; gtfs_metro.zip: publicado el 2025-05-30, feed_version 20250527; gtfs_metro_ligero.zip: publicado el 2026-11-24, feed_version 20261118; gtfs_cercanias.zip: publicado el 2026-11-24; gtfs_interurbanos.zip: publicado el 2026-11-24, feed_version 20261117; gtfs_emt.zip: publicado el 2026-11-24; gtfs_urbanos.zip: publicado el 2026-11-24, feed_version 20261117; crtm_demanda_diaria.xlsx: publicado el 2026-11-18
+- **Fecha de descarga:** 2026-11-30
+- **Versión de los datos:** metro_estaciones: capa editada el 2026-06-05; gtfs_metro.zip: publicado el 2025-05-30, feed_version 20250527; gtfs_metro_ligero.zip: publicado el 2026-11-24, feed_version 20261118; gtfs_cercanias.zip: publicado el 2026-11-24; gtfs_interurbanos.zip: publicado el 2026-11-24, feed_version 20261117; gtfs_emt.zip: publicado el 2026-11-24; gtfs_urbanos.zip: publicado el 2026-11-24, feed_version 20261117; crtm_demanda_diaria.xlsx: publicado el 2026-11-27
 - **Ficheros:**
   - metro_estaciones.geojson (Metro: estaciones (capa de red)): 293 estaciones
   - gtfs_metro.zip (Metro (solo para frecuencias; publicado en mayo de 2025); original `google_transit_M4.zip`): 1.050 registros en stops.txt (location_type 0: 290, location_type 1: 240, location_type 2: 520), 13 líneas, calendario 20250527–20260527
@@ -149,10 +149,10 @@ Generados con `src/procesar.py` en `datos/procesados/<capa>.parquet` (GeoParquet
 |---|---|---|---|
 | secciones_censales | 4.518 polígonos | 4.518 | — |
 | centros_educativos | 7.757 filas | 3.851 | situación BAJA: 3552; situación INACTIVO: 193; situación ANULACIÓN: 76; situación EN TRÁMITE: 28; situación AUTORIZADO PENDIENTE FUNCIONAMIENTO: 2; sin coordenadas: 55 |
-| centros_sanitarios | 15.908 centros | 15.739 | sin coordenadas: 169 |
-| desfibriladores | 13.664 filas | 13.663 | fila duplicada exacta: 1 |
-| hosteleria_osm | 15.690 elementos | 15.690 | — |
-| hosteleria_madrid_capital | 21.611 locales | 17.150 | local cerrado: 1795; local baja reunificación: 350; local baja: 162; local uso vivienda: 48; solo catering o comedor colectivo (CNAE 562): 2039; sin coordenadas: 67 |
+| centros_sanitarios | 15.913 centros | 15.745 | sin coordenadas: 168 |
+| desfibriladores | 13.685 filas | 13.684 | fila duplicada exacta: 1 |
+| hosteleria_osm | 15.694 elementos | 15.694 | — |
+| hosteleria_madrid_capital | 21.612 locales | 17.146 | local cerrado: 1800; local baja reunificación: 351; local baja: 162; local uso vivienda: 48; solo catering o comedor colectivo (CNAE 562): 2038; sin coordenadas: 67 |
 
 **secciones_censales**
 
@@ -164,7 +164,7 @@ Generados con `src/procesar.py` en `datos/procesados/<capa>.parquet` (GeoParquet
 
 **centros_sanitarios**
 
-- 46222 filas (una por servicio) agrupadas en 15908 centros por `centro_nro_registro`; `servicios` separa los servicios con « | ».
+- 46252 filas (una por servicio) agrupadas en 15913 centros por `centro_nro_registro`; `servicios` separa los servicios con « | ».
 - 0 centros con tipo o coordenadas distintos entre sus filas (se toma el primero).
 - No se conserva la dirección postal ni el NIF; el original no trae nombre del centro.
 
@@ -186,9 +186,9 @@ Generados con `src/procesar.py` en `datos/procesados/<capa>.parquet` (GeoParquet
 **hosteleria_madrid_capital**
 
 - Hostelería y restauración = división CNAE 56 (servicios de comidas y bebidas) sin catering ni comedores colectivos (562), que no compiten con un bar abierto al público. `categoria` distingue restauración (561) y bares (563). No incluye alojamiento (55) ni discotecas (93).
-- 142 locales con catering o comedor colectivo y además otra actividad de hostelería se conservan, sin el epígrafe 562.
-- Coordenadas: local 16013, edificio (estimación) 642, agrupación 495, sin coordenadas 67.
-- `tiene_terraza`: terraza en situación «Abierta» en el fichero de terrazas. 409 id_local del fichero de terrazas no están entre los locales de hostelería abiertos.
+- 141 locales con catering o comedor colectivo y además otra actividad de hostelería se conservan, sin el epígrafe 562.
+- Coordenadas: local 16010, edificio (estimación) 643, agrupación 493, sin coordenadas 67.
+- `tiene_terraza`: terraza en situación «Abierta» en el fichero de terrazas. 411 id_local del fichero de terrazas no están entre los locales de hostelería abiertos.
 - No se conserva el rótulo (puede ser un nombre de persona).
 
 **Estimaciones** (supuestos explícitos):
@@ -220,18 +220,18 @@ Generados con `src/procesar_perfil.py` en `datos/procesados/` (GeoParquet, EPSG:
 - Campus por universidad: CEU 3 (11.361); CUNEF 2 (4.342); Comillas 3 (13.067); ESIC 2 (2.762); Nebrija 5 (14.218); UAH 3 (19.695); UAM 3 (26.296); UAX 1 (16.197); UC3M 3 (20.537); UCJC 3 (14.244); UCM 8 (57.745); UEM 2 (24.988); UFV 1 (14.947); UNIE 1 (4.760); UPM 5 (35.377); URJC 6 (44.622); Villanueva 2 (2.529).
 - Universidades de la estadística sin ningún campus en OSM (sus estudiantes no se colocan): UDIT.
 
-**desfibriladores_horario** (13.663 filas → 3.232)
+**desfibriladores_horario** (13.684 filas → 3.234)
 
 - Descartados por en un vehículo (autobús): 2202
 - Descartados por «Centro educativo» junto a un campus universitario (a menos de 150 m): 176
-- Descartados por tipo sin uso en el perfil (Otros, transporte, aeropuertos, colegio ya listado): 6741
-- Descartados por fusionados con otro del mismo sitio: 1312
-- Interpretación de `horario_acceso` (todas las filas): vacio 4380, rango 3239, 24h 3215, vehiculo 2202, no_interpretable 367, expresion 179, eventos 81. rango = horas leídas del texto; expresion = «horario de oficina», «comercial», «lectivo»…; 24h y vacío usan el horario típico del tipo de establecimiento.
+- Descartados por tipo sin uso en el perfil (Otros, transporte, aeropuertos, colegio ya listado): 6758
+- Descartados por fusionados con otro del mismo sitio: 1314
+- Interpretación de `horario_acceso` (todas las filas): vacio 4381, rango 3255, 24h 3218, vehiculo 2202, no_interpretable 368, expresion 179, eventos 81. rango = horas leídas del texto; expresion = «horario de oficina», «comercial», «lectivo»…; 24h y vacío usan el horario típico del tipo de establecimiento.
 - 341 desfibriladores de «Centro educativo» sin ningún centro del listado a menos de 120 m ni campus universitario a menos de 150 m (academias, centros de estudios que no están en ninguna lista): se cuentan como «universitarios» con 1000 usuarios al día y horario universitario (**supuesto**), fusionando los que están a menos de 150 m.
 - Los del mismo tipo a menos de 50 m se fusionan en un solo sitio (`n_dea` = cuántos había).
 - `cliente`, `personas_dia` y `perfil` salen de src/supuestos.py (**estimación**).
 - No se guarda el texto libre de `horario_acceso` (ya está interpretado en `horario_tipo` y en las horas de apertura y cierre, y alguna vez nombra el establecimiento).
-- Domingo (`dom`, `abre_dom`, `cierra_dom`; **supuesto**): si el horario abre el fin de semana y nombra el domingo («L-D», «S y D», festivos, todos los días…), las mismas horas que el sábado; si solo nombra el sábado, cerrado. 914 abren el domingo y 19 abren el sábado pero no el domingo.
+- Domingo (`dom`, `abre_dom`, `cierra_dom`; **supuesto**): si el horario abre el fin de semana y nombra el domingo («L-D», «S y D», festivos, todos los días…), las mismas horas que el sábado; si solo nombra el sábado, cerrado. 913 abren el domingo y 19 abren el sábado pero no el domingo.
 
 **salidas_paradas** (14.990 paradas → 14.990)
 
@@ -246,16 +246,16 @@ Generados con `src/procesar_perfil.py` en `datos/procesados/` (GeoParquet, EPSG:
 - Interurbanos y urbanos comparten `stops.txt`: cada red cuenta solo sus vehículos.
 - Geometría: la parada; en Metro y Metro Ligero, el conjunto de accesos de la estación (`location_type` 2 del GTFS), para medir la distancia a la salida más cercana a la calle.
 - metro: laborable 2026-05-13, sábado 2026-05-09, domingo 2026-05-10 (viajes-plantilla de frequencies.txt expandidos); ese laborable circulan 12 de las 13 líneas del fichero; ese sábado, 12; ese domingo, 12; 271 con la posición de sus accesos; 290 paradas con servicio; 122.515 pasos en laborable
-- metro_ligero: laborable 2026-12-09, sábado 2026-12-05, domingo 2026-12-06; ese laborable circulan 4 de las 4 líneas del fichero; ese sábado, 4; ese domingo, 4; 13 con la posición de sus accesos; 57 paradas con servicio; 12.507 pasos en laborable
+- metro_ligero: laborable 2026-12-15, sábado 2026-12-12, domingo 2026-12-13; ese laborable circulan 4 de las 4 líneas del fichero; ese sábado, 4; ese domingo, 4; 13 con la posición de sus accesos; 57 paradas con servicio; 12.507 pasos en laborable
 - cercanias: laborable 2026-12-17, sábado 2026-12-05, domingo 2026-12-13; ese laborable circulan 11 de las 12 líneas del fichero; ese sábado, 11; ese domingo, 11; línea C9 excluida (sin servicio habitual: cerrada por obras); 93 paradas con servicio; 19.235 pasos en laborable
-- emt: laborable 2026-12-09, sábado 2026-12-05, domingo 2026-12-06; ese laborable circulan 234 de las 239 líneas del fichero; ese sábado, 220; ese domingo, 220; 4934 paradas con servicio; 979.539 pasos en laborable
-- interurbanos: laborable 2026-12-15, sábado 2026-12-05, domingo 2026-12-20; ese laborable circulan 330 de las 354 líneas del fichero; ese sábado, 298; ese domingo, 294; 5666 viajes de 68 líneas sin hora en cada parada, contados con la hora estimada (salida + 117 s por parada); 52 repetidos y 1 sin hora de salida, descartados; 6625 paradas con servicio; 862.848 pasos en laborable
-- urbanos: laborable 2026-12-15, sábado 2026-12-05, domingo 2026-12-13; ese laborable circulan 107 de las 117 líneas del fichero; ese sábado, 87; ese domingo, 85; 1578 viajes de 24 líneas sin hora en cada parada, contados con la hora estimada (salida + 90 s por parada); 52 repetidos y 0 sin hora de salida, descartados; 2991 paradas con servicio; 256.277 pasos en laborable
+- emt: laborable 2026-12-15, sábado 2026-12-12, domingo 2026-12-13; ese laborable circulan 234 de las 239 líneas del fichero; ese sábado, 220; ese domingo, 220; 4934 paradas con servicio; 979.539 pasos en laborable
+- interurbanos: laborable 2026-12-15, sábado 2026-12-12, domingo 2026-12-20; ese laborable circulan 330 de las 354 líneas del fichero; ese sábado, 298; ese domingo, 294; 5666 viajes de 68 líneas sin hora en cada parada, contados con la hora estimada (salida + 117 s por parada); 52 repetidos y 1 sin hora de salida, descartados; 6625 paradas con servicio; 862.848 pasos en laborable
+- urbanos: laborable 2026-12-15, sábado 2026-12-12, domingo 2026-12-20; ese laborable circulan 107 de las 117 líneas del fichero; ese sábado, 87; ese domingo, 85; 1578 viajes de 24 líneas sin hora en cada parada, contados con la hora estimada (salida + 90 s por parada); 52 repetidos y 0 sin hora de salida, descartados; 2991 paradas con servicio; 256.277 pasos en laborable
 - metro: **línea 3 reconstruida (estimación)**. El GTFS trae sus andenes pero ningún viaje. En cada andén (18 propios y 1 de otra línea en la misma estación: EL CASAR) se ponen, hora a hora, los trenes de la estación mediana de las líneas 1, 2, 4, 5 (media de las cuatro): 461 trenes al día en laborable, 370 en sábado y 336 en domingo, sumando los dos sentidos.
-- Calibración con la demanda diaria del CRTM (2026-09-20 a 2026-11-15; mediana de martes a jueves, de sábados y de domingos, sin días flojos): personas por paso = 2 × viajeros del día / pasos de vehículos del día en el GTFS. **Estimación**: igual en todas las paradas de la red.
-- Laborable: Conc. por carretera 1.140.012 viajeros / 1.119.125 pasos → 2.0 personas por paso; EMT 1.769.948 viajeros / 979.539 pasos → 3.6 personas por paso; Metro de Madrid 2.555.438 viajeros / 122.515 pasos → 41.7 personas por paso; Renfe Cercanías 746.012 viajeros / 19.235 pasos → 77.6 personas por paso
-- Sábado: Conc. por carretera 562.112 viajeros / 848.037 pasos → 1.3 personas por paso; EMT 1.073.299 viajeros / 655.345 pasos → 3.3 personas por paso; Metro de Madrid 1.778.864 viajeros / 100.230 pasos → 35.5 personas por paso; Renfe Cercanías 427.702 viajeros / 16.064 pasos → 53.2 personas por paso
-- Domingo: Conc. por carretera 392.603 viajeros / 802.919 pasos → 1.0 personas por paso; EMT 790.860 viajeros / 536.343 pasos → 2.9 personas por paso; Metro de Madrid 1.387.005 viajeros / 95.582 pasos → 29.0 personas por paso; Renfe Cercanías 339.780 viajeros / 15.961 pasos → 42.6 personas por paso
+- Calibración con la demanda diaria del CRTM (2026-09-27 a 2026-11-22; mediana de martes a jueves, de sábados y de domingos, sin días flojos): personas por paso = 2 × viajeros del día / pasos de vehículos del día en el GTFS. **Estimación**: igual en todas las paradas de la red.
+- Laborable: Conc. por carretera 1.138.404 viajeros / 1.119.125 pasos → 2.0 personas por paso; EMT 1.768.702 viajeros / 979.539 pasos → 3.6 personas por paso; Metro de Madrid 2.556.674 viajeros / 122.515 pasos → 41.7 personas por paso; Renfe Cercanías 746.012 viajeros / 19.235 pasos → 77.6 personas por paso
+- Sábado: Conc. por carretera 560.998 viajeros / 848.289 pasos → 1.3 personas por paso; EMT 1.061.899 viajeros / 655.345 pasos → 3.2 personas por paso; Metro de Madrid 1.780.640 viajeros / 100.230 pasos → 35.5 personas por paso; Renfe Cercanías 424.566 viajeros / 16.064 pasos → 52.9 personas por paso
+- Domingo: Conc. por carretera 387.046 viajeros / 829.039 pasos → 0.9 personas por paso; EMT 791.838 viajeros / 536.343 pasos → 3.0 personas por paso; Metro de Madrid 1.381.190 viajeros / 95.582 pasos → 28.9 personas por paso; Renfe Cercanías 327.798 viajeros / 15.961 pasos → 41.1 personas por paso
 - Cercanías: 19 estaciones con viajeros subidos y bajados propios (portal, conjunto 1923861, año 2024); su valor es el de la red multiplicado por la proporción entre la estación y la media de la red: SOL ×3.42, VILLAVERDE BAJO ×1.12, VICALVARO ×1.41, CHAMARTIN ×1.40, VILLAVERDE ALTO ×1.43, ALUCHE ×1.56, MOSTOLES ×1.62, VALLECAS ×1.69, ATOCHA ×4.58, NUEVOS MINISTERIOS ×2.47, MENDEZ ALVARO ×1.83, RECOLETOS ×0.93, FUENLABRADA ×1.87, PARLA ×2.60, EMBAJADORES ×1.58, PRINCIPE PIO ×1.93, ALCALA DE HENARES ×1.66, LEGANES ×1.58, CANTOBLANCO ×1.84. Sin emparejar (sin dato o nombre ambiguo): GETAFE, ENTREVIAS.
 
 **lineas_paradas** (36.181 pares parada-línea-sentido → 36.181)
@@ -265,9 +265,9 @@ Generados con `src/procesar_perfil.py` en `datos/procesados/` (GeoParquet, EPSG:
 - `estimada` vale verdadero en las líneas reconstruidas (línea 3 de Metro): sus vehículos son una **estimación** (ver `salidas_paradas`).
 - Las líneas que «no salen» no tienen viajes ese laborable: no tienen ninguno en el fichero, solo circulan en fin de semana o festivo, o están excluidas por obras (C9 de Cercanías).
 - metro: 13 líneas con servicio el 2026-05-13 (la 3, reconstruida: **estimación**)
-- metro_ligero: 4 líneas con servicio el 2026-12-09
+- metro_ligero: 4 líneas con servicio el 2026-12-15
 - cercanias: 11 líneas con servicio el 2026-12-17; no salen: C9
-- emt: 234 líneas con servicio el 2026-12-09; no salen: 172SF, SE6, SE702, SE704, SE721 (sin ningún viaje en el fichero: SE721)
+- emt: 234 líneas con servicio el 2026-12-15; no salen: 172SF, SE6, SE702, SE704, SE721 (sin ningún viaje en el fichero: SE721)
 - interurbanos: 330 líneas con servicio el 2026-12-15; no salen: 331, 411, 412, 413, 414, 415, 416, 635, 692, 720, 721, 722, 723, 724, 725, 726, 727, 728, 827A, N301, N302, N403, N702, N908 (sin ningún viaje en el fichero: 331, 411, 412, 413, 414, 415, 416, 635, 720, 721, 722, 723, 724, 725, 726, 727, 728, 827A, N301, N302, N403, N702, N908)
 - urbanos: 107 líneas con servicio el 2026-12-15; no salen: 3A, I1, SE, i1 (sin ningún viaje en el fichero: 3A, I1, SE, i1)
 
